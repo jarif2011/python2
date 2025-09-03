@@ -1,0 +1,23 @@
+
+import random
+
+print("Welcome to number guessing game")
+
+print("Computer will randomly guess a number between 1-10")
+
+computer=random.randint(1,10)
+
+guess = int(input("Guess a random number between 1-10"))
+
+while guess != computer:
+
+    print("That's wrong bruh")
+
+guess = int(input("Guess a random number between 1-10"))
+
+
+if guess==computer:
+
+    print("aww man guess you got it right, whatever")
+
+print("Do it again")

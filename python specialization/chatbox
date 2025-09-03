@@ -1,0 +1,4 @@
+name=input("What is your name")
+print("good evening",name)
+country=input("which country are you from")
+print("beutiful country",country)
